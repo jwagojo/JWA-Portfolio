@@ -30,7 +30,7 @@ function Experience() {
             "Implemented semantic vector searches and hybrid filtering across Bedrock Knowledge Bases (OpenSearch), evaluating Confluence document similarity via confidence scores to automatically post documentation update suggestions to PRs.",
             "Architected the system as a GitHub Composite Action using a 'Hub and Spoke' deployment model, enabling dynamic parameterization and seamless adoption across 50+ organizational repositories without duplicate maintenance."
         ],
-        date: 'June 2026 - Present'
+        date: 'June 2026 - August 2026'
         },
 
         {
