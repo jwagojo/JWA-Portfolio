@@ -25,12 +25,12 @@ function Experience() {
             'https://yt3.googleusercontent.com/Vks7INjMUwJUMITpWC6AzfSoRTPJ7g2Jzhu9XRages_wCF742wjfUYgf9hqiZ49OznSmAzM94A=s900-c-k-c0x00ffffff-no-rj',
         location:'Boston, MA',
         bio: [
-            "Engineered a serverless, event-driven RAG pipeline within GitHub Actions to sync codebase updates, utilizing the Amazon Bedrock Confluence Data Source connector for automated, incremental knowledge ingestion.",
-            "Developed a Python script leveraging the GitHub REST API to extract PR metadata and raw Git diffs, applying a Map-Reduce summarization strategy with AWS Bedrock LLMs to efficiently process massive code changes.",
-            "Implemented semantic vector searches and hybrid filtering across Bedrock Knowledge Bases (OpenSearch), evaluating Confluence document similarity via confidence scores to automatically post documentation update suggestions to PRs.",
-            "Architected the system as a GitHub Composite Action using a 'Hub and Spoke' deployment model, enabling dynamic parameterization and seamless adoption across 50+ organizational repositories without duplicate maintenance."
+            "Engineered a company-wide documentation tool adopted across 50+ repositories that monitors pull requests, summarizes code changes via AWS Bedrock (Claude Haiku), and posts ranked Confluence update suggestions directly on PRs.",
+            "Developed a Python pipeline using the GitHub REST API to fetch PR diffs, applying a category-aware compression strategy (50,000-word budget) to safely process massive PRs prior to Bedrock summarization.",
+            "Implemented hybrid vector/lexical retrieval across a Bedrock Knowledge Base with Cohere native reranking, scoring Confluence pages via custom heuristics to surface the most relevant docs per PR.",
+            "Built a scheduled GitHub Actions pipeline to export Confluence pages to Markdown, push updates to S3, and trigger Bedrock KB ingestion, packaged as a Composite Action for seamless adoption."
         ],
-        date: 'June 2026 - August 2026'
+        date: 'June 2026 - Aug 2026'
         },
 
         {
@@ -39,12 +39,13 @@ function Experience() {
         image:
             'https://www.ibm.com/brand/experience-guides/developer/b1db1ae501d522a1a4b49613fe07c9f1/01_8-bar-positive.svg',
         location:'Lowell, MA',
-        bio: ["Architected a multi-layer AI pipeline using LangGraph to autonomously analyze FVT results across 10 pipelines, reducing manual triage time from hours to minutes, classifying failures via IBM Bob log extraction with RAG-augmented context, then deduplicating defects through a state machine integrated with the JIRA REST API.",
-            "Engineered a multi-phase eligibility system filtering 70–80% of pipeline noise before AI processing via stagnation detection and version change analysis, propagating valid builds through an Apache Kafka event-driven architecture.",
-            "Queried execution data from a pre-existing MongoDB instance, architected a new PostgreSQL database for logging failures, and engineered the FVT Diagnostic Tool using Flask with 30+ REST API endpoints and dynamic template rendering for pipeline monitoring, flaky test analysis, and defect tracking dashboard.",
-            "Implemented a Redis-backed multi-layer caching strategy for classification results and JIRA deduplication data, and built an event-driven Slack alerting system with per-pipeline rate limiting to notify engineering teams of build failures in real time."
+        bio: [
+            "Built the FVT Diagnostic Tool, an AI-powered triage system using a 3-layer LangGraph state machine to classify IBM MAS FVT failures as test script, environment, or product issues via IBM Bob with RAG-augmented retrieval, auto-filing and deduplicating defects through the Jira REST API to reduce manual triage from hours to minutes.",
+            "Engineered the tool's multi-phase eligibility gate using stagnation detection, version change analysis, and Ansible readiness checks to filter pipeline noise, propagating valid builds through an Apache Kafka event-driven architecture with partition-keyed ordering and manual offset commits.",
+            "Queried FVT execution data from a pre-existing MongoDB instance and architected a new database collection for failure logging, then built a Flask backend with 50+ REST API endpoints and dynamic template rendering for pipeline monitoring, flaky test analysis, and defect tracking.",
+            "Implemented a Redis-backed caching layer across the tool's classification and bug-tracking stages to prevent duplicate Jira filings, and built an event-driven Slack alerting system to notify teams of eligibility failures in real time."
         ],
-        date: 'Jan 2026 - May 2026'
+        date: 'January 2026 - May 2026'
         }, 
         
         {
