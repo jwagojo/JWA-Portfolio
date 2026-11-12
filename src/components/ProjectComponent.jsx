@@ -2,21 +2,18 @@
 
 function ProjectComponent({data}) {
 
-    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
-
     return (
-        <a className={`flex items-center gap-8 p-6 ${isMobile ? 'flex-col' : 'flex-row'}`} 
+        <a className="flex flex-col items-center gap-8 p-6 md:flex-row"
         href={data.link}
         target="_blank"
         rel="noopener noreferrer"
         >
-            <div className="w-64 h-64 flex-shrink-0">
-                <img 
+            <div className={`w-64 max-w-full shrink-0 ${data.showFullImage ? 'lg:w-80' : ''}`}>
+                <img
                     src={data.imageURL}
-                    alt={data.name}
-                    className="w-full h-full object-cover rounded-lg"
-                >
-                </img>
+                    alt={data.imageAlt ?? data.name}
+                    className={`block w-full rounded-lg ${data.showFullImage ? 'h-auto' : 'aspect-square object-cover'}`}
+                />
             </div>
             <div className="flex-1">
                 <h2 className="text-2xl font-bold mb-4 bg-white rounded-md text-black p-1 inline-block w-fit">{data.name}</h2>

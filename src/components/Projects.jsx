@@ -3,12 +3,25 @@ import { useEffect, useRef, useState } from "react";
 
 function Projects() {
 
-    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
     const containerRef = useRef(null);
     const [itemOpacities, setItemOpacities] = useState([]);
     const [showScrollIndicator, setShowScrollIndicator] = useState(true);
 
     const Projects = [
+        {
+        name: 'Dwell',
+        imageURL: '/img/Dwell.png',
+        imageAlt: 'Dwell homepage showing a destination search and a map of EV chargers near Cambridge',
+        showFullImage: true,
+        overview: 'A peer-to-peer EV charging and parking platform that lets drivers reserve a home charger near their destination or an MBTA station.',
+        techstack: 'React, TypeScript, Vite, Tailwind CSS, MapLibre GL, AWS CDK, API Gateway, Lambda, DynamoDB, Cognito, S3, Amplify',
+        link: 'https://github.com/jwagojo/Dwell',
+        details: [
+            'Drivers search an interactive map and filter chargers by plug compatibility, availability, price, and walking time.',
+            'The pricing engine estimates charging costs using local electricity rates, charger output, and the vehicle’s AC charging limit.',
+            'The serverless backend handles host listings, reservations, and photo check-ins. Checkout is simulated.'
+        ]
+        },
         {
         name: 'Audiobyte',
         imageURL: '/img/Audiobyte.jpg',
@@ -86,7 +99,6 @@ function Projects() {
 
             const opacities = Array.from(items).map((item) => {
                 const itemRect = item.getBoundingClientRect();
-                const itemBottom = itemRect.bottom;
                 const itemCenter = itemRect.top + itemRect.height / 2;
 
                 // Calculate distance from container bottom

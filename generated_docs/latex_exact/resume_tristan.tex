@@ -1,0 +1,176 @@
+% resume_tristan.tex
+
+\documentclass[letterpaper,11pt]{article}
+
+% --------------- PACKAGES -----------------------
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage[dvipsnames]{xcolor}
+% Omitted for XeLaTeX rendering; this affects PDF text mapping only, not layout.
+
+% ---------- RESUME FORMAT ADJUSTMENTS -------------
+% Decreased margins to maximize page space
+\addtolength{\oddsidemargin}{-0.75in}
+\addtolength{\evensidemargin}{-0.75in}
+\addtolength{\textwidth}{1.5in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Omitted for XeLaTeX rendering; this affects PDF text mapping only, not layout.
+
+% ---------- CUSTOM COMMANDS -----------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------RESUME STARTS HERE----------------------
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Tristan Sou} \\ \vspace{2pt}
+  \href{tel:9789998889}{\textcolor{black}{\faPhone\enspace \textbf{\small 978-999-8889}}} $|$
+  \href{mailto:tristan_sou@student.uml.edu}{\textcolor{black}{\faEnvelopeO\enspace \textbf{\small tristan\_sou@student.uml.edu}}} $|$
+  \href{https://www.linkedin.com/in/tristansou}{\textcolor{black}{\faLinkedin\enspace \textbf{\small linkedin.com/in/tristansou}}} $|$
+  \textcolor{black}{\faMapMarker\enspace \textbf{\small Dracut, MA}}
+\end{center}
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of Massachusetts Lowell}{Lowell, MA}
+    {Bachelor of Science in Business Administration}{Anticipated May 2028}
+     \resumeProjectHeading
+    {\textbf{}  \emph{\textcolor{black}{Concentration: Accounting}}}{3.84 GPA}
+    \resumeItemListStart
+      \resumeItem{\textbf{Awards:} Chancellor's list, Dean's list, UML scholarship, Dean's scholarship}
+      \resumeItem{\textbf{Organizations:} River Hawks Scholars Academy, UMass Lowell Men's Club Volleyball}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- PROJECTS -----------
+\section{Academic Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+    {\textbf{Managerial Accounting Analysis} $|$ \emph{\textcolor{black}{ACCT 2020 Acctng/Managerial}}}{}
+    \resumeItemListStart
+      \resumeItem{Conducted data-driven financial analysis using Tableau dashboards, including revenue/expense evaluation, cost variance analysis, and contribution margins.}
+      \resumeItem{Developed production and materials budgets, improving understanding of cost behavior and operational efficiency.}
+      \resumeItem{Applied analytical reasoning to identify profitability drivers and support strategic decision-making.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Accounting Cycle Project} $|$ \emph{\textcolor{black}{HONORS READY-FINANCIAL ACCOUNTING}}}{Dec 2025}
+    \resumeItemListStart
+      \resumeItem{Completed the comprehensive accounting cycle for a simulated corporate entity, recording complex day-to-day financial transactions.}
+      \resumeItem{Posted journal entries to general ledger T-accounts, calculated trial balances, and prepared adjusting and closing entries at period end.}
+      \resumeItem{Reconciled ending balances to ensure accuracy and compliance with core financial accounting principles.}
+      \resumeItem{Prepared and formatted presentation-ready financial statements, including the Income Statement, Statement of Stockholders' Equity, and Balance Sheet.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Entrepreneurship Project – Healthy Campus Vending} $|$ \emph{\textcolor{black}{Intro Entrepreneurship \& Bus}}}{Dec 2024}
+    \resumeItemListStart
+      \resumeItem{Designed a scalable business model to improve student and faculty access to affordable, healthy snacks across campus facilities.}
+      \resumeItem{Analyzed primary market demand, evaluated the competitor landscape, and projected initial startup costs and break-even points.}
+      \resumeItem{Proposed operational features, including ID card swipe integration and data-driven product selection to maximize adoption.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- CERTIFICATIONS -----------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Bloomberg Finance Fundamentals (BFF) Certification} $|$ \emph{\textcolor{black}{Bloomberg for Education}}}{2026}
+    \resumeItemListStart
+      \resumeItem{Completed training on financial markets, investment strategies, and economic fundamentals.}
+      \resumeItem{Applied real-world data analysis using Bloomberg Terminal tools.}
+      \resumeItem{Developed skills in financial research, risk analysis, and data-driven decision-making.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- PROFESSIONAL EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Gong Cha}{Lowell, MA}
+    {Team Member}{Aug 2025 - Present}
+    \resumeItemListStart
+      \resumeItem{Delivered consistent, high-quality customer service in a high-volume environment, ensuring positive guest experiences.}
+      \resumeItem{Processed over 50 transactions per shift using POS systems with high accuracy and efficiency.}
+      \resumeItem{Collaborated with team members to manage peak hours, resolve inquiries, and proactively maintain a clean workspace.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {PROPEL University of Massachusetts Lowell}{Lowell, MA}
+    {Research Intern, Biomanufacturing \& Electromagnetics}{July 2023 - Aug 2023}
+    \resumeItemListStart
+      \resumeItem{Aided in literature reviews and data analysis to support ongoing biomanufacturing and electromagnetics research.}
+      \resumeItem{Conducted computer-aided drafting (CAD) tasks and assisted in executing electrical and Radio Frequency (RF) hardware tests.}
+      \resumeItem{Worked closely with researchers to build a foundational understanding of applied electrical engineering principles.}
+      \resumeItem{Assisted with technical documentation and data entry, significantly strengthening attention to detail.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- SKILLS & TOOLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Accounting}{: Journal Entries, Adjusting \& Closing Entries, T-Accounts, Financial Statements} \\
+    \textbf{Software}{: Microsoft Excel (formulas, basic data analysis), Word, PowerPoint, Tableau, Bloomberg Terminal}
+  }}
+\end{itemize}
+
+\end{document}

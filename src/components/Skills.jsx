@@ -10,7 +10,7 @@ function Skills() {
         },
         {
             label: 'Web Technologies',
-            skills: ['React.js', 'Next.js', 'Node.js', 'Flask', 'Tailwind CSS', 'JWT', 'REST API', 'GraphQL', 'Docker']
+            skills: ['React.js', 'Next.js', 'Node.js', 'Flask', 'Tailwind CSS', 'Vite', 'MapLibre GL', 'JWT', 'REST API', 'GraphQL', 'Docker']
         },
         {
             label: 'AI & ML',
@@ -18,11 +18,11 @@ function Skills() {
         },
         {
             label: 'Cloud & Architecture',
-            skills: ['AWS CDK', 'Serverless Architecture', 'AWS', 'Azure', 'Git', 'GitHub Actions', 'IBM Cloud', 'OpenShift (Red Hat)', 'Kubernetes', 'Tekton']
+            skills: ['AWS CDK', 'Serverless Architecture', 'AWS', 'API Gateway', 'Lambda', 'DynamoDB', 'Cognito', 'S3', 'Amplify', 'Azure', 'Git', 'GitHub Actions', 'IBM Cloud', 'OpenShift (Red Hat)', 'Kubernetes', 'Tekton']
         },
         {
             label: 'Developer Tools',
-            skills: ['GitHub', 'Linux', 'JIRA', 'Confluence', 'PostgreSQL', 'MongoDB', 'Scrum', 'Agile', 'FVT']
+            skills: ['GitHub', 'Linux', 'JIRA', 'Confluence', 'PostgreSQL', 'MongoDB', 'Vitest', 'Scrum', 'Agile', 'FVT']
         },
     ];
 
