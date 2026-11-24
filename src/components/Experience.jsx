@@ -37,7 +37,7 @@ function Experience() {
         name: 'IBM',
         username: 'Software Developer Intern',
         image:
-            'https://www.ibm.com/brand/experience-guides/developer/b1db1ae501d522a1a4b49613fe07c9f1/01_8-bar-positive.svg',
+            'https://www.ibm.com/design/workplace/static/b27134c35dd583ceeb9ef7ef837c7614/1b824/foundation-logos.png',
         location:'Lowell, MA',
         bio: [
             "Built the FVT Diagnostic Tool, an AI-powered triage system using a 3-layer LangGraph state machine to classify IBM MAS FVT failures as test script, environment, or product issues via IBM Bob with RAG-augmented retrieval, auto-filing and deduplicating defects through the Jira REST API to reduce manual triage from hours to minutes.",
