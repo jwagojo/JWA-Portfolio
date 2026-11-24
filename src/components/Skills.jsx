@@ -10,11 +10,15 @@ function Skills() {
         },
         {
             label: 'Web Technologies',
-            skills: ['React.js', 'Next.js', 'Node.js', 'Flask', 'Tailwind CSS', 'Vite', 'MapLibre GL', 'JWT', 'REST API', 'GraphQL', 'Docker']
+            skills: ['React.js', 'Next.js', 'Node.js', 'Flask', 'FastAPI', 'Tailwind CSS', 'Vite', 'MapLibre GL', 'JWT', 'REST API', 'GraphQL', 'Docker']
         },
         {
             label: 'AI & ML',
             skills: ['LLMs', 'Generative AI', 'RAG', 'LangGraph', 'Amazon Bedrock', 'OpenSearch', 'OpenCV', 'YOLOv8']
+        },
+        {
+            label: 'Data & Geospatial',
+            skills: ['pandas', 'NumPy', 'SciPy', 'NetworkX', 'OSMnx', 'Shapely', 'KD-tree Spatial Indexing', "Dijkstra's Algorithm"]
         },
         {
             label: 'Cloud & Architecture',

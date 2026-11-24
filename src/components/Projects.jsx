@@ -9,6 +9,20 @@ function Projects() {
 
     const Projects = [
         {
+        name: 'Luma (1st Place - BostonHacks 2026)',
+        imageURL: '/img/Luma.jpg',
+        imageAlt: 'Luma map showing walking routes compared by historical risk exposure in Boston',
+        showFullImage: true,
+        overview: 'A walking-route safety app that compares Boston walking routes using historical risk exposure, streetlights, and live 311 reports. 1st Place Winner at BostonHacks 2026 (Boundless Boston Track).',
+        techstack: 'Next.js (React), TypeScript, Python, FastAPI, MapLibre GL, NetworkX, OSMnx, Docker',
+        link: 'https://github.com/jwagojo/Luma',
+        details: [
+            'Engineered a historical risk exposure model using 2021–2026 Boston Police records, combining incident severity, Gaussian distance weighting, exponential recency decay, and time-of-day patterns; applied KD-tree spatial indexing to precompute 24 hourly exposure scores per walking-network segment.',
+            'Implemented weighted Dijkstra routing to compare up to five walking routes, integrating exposure scores, documented streetlights, and live Boston 311 reports while enforcing configurable detour limits.',
+            'Developed interactive crime heatmaps, route comparisons, and GPS turn-by-turn navigation with off-route detection, automatic rerouting, and simulated walks.'
+        ]
+        },
+        {
         name: 'Dwell',
         imageURL: '/img/Dwell.png',
         imageAlt: 'Dwell homepage showing a destination search and a map of EV chargers near Cambridge',
@@ -17,9 +31,10 @@ function Projects() {
         techstack: 'React, TypeScript, Vite, Tailwind CSS, MapLibre GL, AWS CDK, API Gateway, Lambda, DynamoDB, Cognito, S3, Amplify',
         link: 'https://github.com/jwagojo/Dwell',
         details: [
-            'Drivers search an interactive map and filter chargers by plug compatibility, availability, price, and walking time.',
-            'The pricing engine estimates charging costs using local electricity rates, charger output, and the vehicle’s AC charging limit.',
-            'The serverless backend handles host listings, reservations, and photo check-ins. Checkout is simulated.'
+            'Built a peer-to-peer EV charging and parking platform using React and TypeScript, connecting drivers with homeowners offering residential chargers.',
+            'Developed interactive map search with address lookup, geolocation, and filters for vehicle compatibility, availability, price, and walking distance.',
+            'Implemented a dynamic pricing engine using charger output, vehicle charging limits, EIA electricity rates, and host earnings to estimate booking costs.',
+            'Created an AWS serverless backend with Cognito, Lambda, API Gateway, DynamoDB, and S3 to manage accounts, listings, reservations, and photo-verified check-ins.'
         ]
         },
         {
