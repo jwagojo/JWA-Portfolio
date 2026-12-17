@@ -8,6 +8,7 @@ function Projects() {
     const [showScrollIndicator, setShowScrollIndicator] = useState(true);
 
     const Projects = [
+       
         {
         name: 'Luma (1st Place - BostonHacks 2026)',
         imageURL: '/img/Luma.jpg',
@@ -20,6 +21,20 @@ function Projects() {
             'Engineered a historical risk exposure model using 2021–2026 Boston Police records, combining incident severity, Gaussian distance weighting, exponential recency decay, and time-of-day patterns; applied KD-tree spatial indexing to precompute 24 hourly exposure scores per walking-network segment.',
             'Implemented weighted Dijkstra routing to compare up to five walking routes, integrating exposure scores, documented streetlights, and live Boston 311 reports while enforcing configurable detour limits.',
             'Developed interactive crime heatmaps, route comparisons, and GPS turn-by-turn navigation with off-route detection, automatic rerouting, and simulated walks.'
+        ]
+        },
+        {
+        name: 'Boston 311 Demand Forecasting',
+        imageURL: '/img/Boston%20311%20Demand%20Forecasting.png',
+        imageAlt: 'First page of the Predicting Boston 311 Neighborhood Service Demand report',
+        showFullImage: true,
+        overview: 'A forecasting study that predicts next-week Boston 311 demand for pothole repair, street cleaning, and missed waste collection across 17 neighborhoods.',
+        techstack: 'Python, pandas, NumPy, scikit-learn',
+        link: '/docs/Report.pdf',
+        details: [
+            'Built a Python data pipeline that filtered 3.3 million Boston 311 records and aggregated 563,786 relevant requests into weekly counts across 17 neighborhoods for pothole repair, street cleaning, and missed waste collection.',
+            'Trained and tuned linear regression, random forest, and gradient boosting models to forecast next-week demand using lagged counts, rolling averages, and calendar features, with time-based validation on 2023–2024 data.',
+            'Achieved a 5.43 mean absolute error with a neighborhood-level random forest on the held-out 2025 test set, 13% lower than the best citywide model and 2.5% lower than the four-week moving-average baseline.'
         ]
         },
         {
